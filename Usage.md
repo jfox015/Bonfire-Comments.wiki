@@ -48,3 +48,4 @@ To display comments for a **news article**:
     elseif (isset($comment_count) && !empty($comment_count)) :
         echo ('<h4><span class="label">'.$comment_count.'</span> Comments</h4>');
     endif;
+    ?>
